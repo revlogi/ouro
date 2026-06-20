@@ -1,0 +1,5 @@
+let i = 0
+while i < __code_len__ {
+  putchar(mem[i])
+  i = i + 1
+}
